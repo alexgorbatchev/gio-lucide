@@ -14,3 +14,7 @@ vet:
 # Regenerate all 1,777 Lucide icons from upstream
 generate:
     go run ./cmd/generate
+
+# Download project dependencies for local development
+setup:
+    go mod download
