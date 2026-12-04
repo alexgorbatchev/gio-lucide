@@ -35,7 +35,7 @@ Native Go vector icon package for Gio (gioui.org) implementing the complete 1,70
 
 ## Boundaries
 - **Always:** Automatically record all new user instructions in `AGENTS.md` immediately upon receipt (check with user if existing instructions conflict).
-- **Always:** Any time code is changed such that results from running that code are changed, a test file must be changed as well; 90% code coverage is required (the `scripts/` folder is excluded from this rule).
+- For executable behavior changes, add or update meaningful behavioral tests and apply the coverage scope and metrics in the `programming` skill.
 - **Always:** Pass all tests and static analysis with zero warnings before publishing.
 - **Never:** Render icons using raster bitmaps or CPU image conversions when GPU vector paths are available.
 
